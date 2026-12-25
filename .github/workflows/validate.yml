@@ -43,7 +43,8 @@ jobs:
           python scripts/build_skills_json.py
           python scripts/generate_site.py
           python scripts/build_eval_config.py
-          if ! git diff --quiet; then
+          # Los generadores escriben la fecha del día; un cambio solo de fecha no es un error.
+          if ! git diff --exit-code -I'<lastmod>' -I'^  "updated":' >/dev/null; then
             echo "::error::Generated output is stale. Run these locally and commit the result:"
             echo "  python scripts/build_skills_json.py"
             echo "  python scripts/generate_site.py"

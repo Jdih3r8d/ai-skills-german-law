@@ -17,6 +17,8 @@
 > Do not send Mandatsdaten to a model without a § 203 StGB-compliant gateway ([setup](docs/references/gateway-setup.md)).
 > Check every case citation marked `[unverifiziert – prüfen]` in Beck-Online, juris or openjur before you rely on it.
 
+> **Edición ampliada.** Esta copia añade paquetes de leasing, acceso a información, impuestos y autónomos. Empieza por la [guía rápida en español](GUIA.md).
+
 ## Add it to your assistant
 
 | Where you work | How to add it |

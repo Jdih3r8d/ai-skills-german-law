@@ -337,6 +337,36 @@
       "name": "krypto-mikar",
       "source": "./plugins/krypto-mikar",
       "description": "Kryptowerteaufsicht nach MiCAR (VO (EU) 2023/1114) und KMAG: Tokenklassen, Whitepaper und Haftung, CASP-Zulassung Art. 59 ff., Marktmissbrauch Art. 86–92, Übergangsfrist § 50 KMAG bis 31.12.2025."
+    },
+    {
+      "name": "ahorro-fiscal-einzelunternehmen",
+      "source": "./propio/ahorro-fiscal-einzelunternehmen",
+      "description": "Ahorro fiscal legal para un Einzelunternehmen: inversiones, coche, gastos, Gewerbesteuer, IVA y liquidez, con límites y riesgos."
+    },
+    {
+      "name": "leasingrecht-praxis",
+      "source": "./extern/leasingrecht-praxis",
+      "description": "Leasingrecht (Klotzkette): Fahrzeug- und Objektleasing, Mängel, Restwert, Rückgabe, Kündigung und Vertragsprüfung."
+    },
+    {
+      "name": "informationsfreiheit-presseauskunft",
+      "source": "./extern/informationsfreiheit-presseauskunft",
+      "description": "Informationsfreiheit (Klotzkette): Antrag, Kosten, Fristen, Widerspruch und Klage nach IFG, UIG, VIG und Landesrecht."
+    },
+    {
+      "name": "solo-selbststaendige-praxis",
+      "source": "./extern/solo-selbststaendige-praxis",
+      "description": "Solo-Selbstständige (Klotzkette): Anmeldung, Steuern, Rechnungen, Verträge, Versicherungen, Zahlungsausfall und Krise."
+    },
+    {
+      "name": "steuerrecht-anwalt-und-berater",
+      "source": "./extern/steuerrecht-anwalt-und-berater",
+      "description": "Steuerrecht für Berater (Klotzkette): Rechtsbehelfe, Betriebsprüfung, Umsatzsteuer, BWA, Abschluss, Lohn und Liquidität."
+    },
+    {
+      "name": "steuer-skill",
+      "source": "./extern/steuer-skill",
+      "description": "Steuererklärung für Arbeitnehmer in DE und AT (Willi Neubauer): Belege, Werbungskosten, Fristen und Bescheidprüfung."
     }
   ]
 }
