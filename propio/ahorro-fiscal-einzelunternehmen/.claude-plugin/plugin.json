@@ -1,0 +1,6 @@
+{
+  "name": "ahorro-fiscal-einzelunternehmen",
+  "version": "0.1.0",
+  "description": "Ahorro fiscal legal para un Einzelunternehmen en Alemania: opciones, límites, fechas y riesgos, con la norma de cada una.",
+  "license": "Apache-2.0 OR MIT"
+}

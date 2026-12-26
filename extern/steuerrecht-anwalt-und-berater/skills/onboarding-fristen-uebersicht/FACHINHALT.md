@@ -1,0 +1,62 @@
+---
+name: onboarding-fristen-uebersicht
+description: "Für Steuerrechtliche Fristen — der Überblick: prüft Frist, Form, Zuständigkeit und Eilbedarf; Ergebnis: Fristen- und Risikoampel. Fachgebiet: Steuerrecht – Steuerberater und Anwälte. Route: onboarding-fristen-uebersicht."
+---
+
+# Steuerrechtliche Fristen — der Überblick
+
+## Fachlicher Anker
+
+- **Normen:** § 6a, § 122 Abs. 2 AO, § 122a AO.
+- **Entscheidungs-/Quellenanker:** Tragende Rechtsprechung nur mit Gericht, Datum, Aktenzeichen und frei prüfbarer Quelle einsetzen; keine Entscheidung aus Modellwissen erzwingen.
+- **Quellenhygiene:** `references/quellenhygiene.md` und `references/zitierweise.md` beachten.
+
+## Triage — kläre vor der Bearbeitung
+
+1. Welches Schriftstueck loest die Frist aus (Bescheid, Einspruchsentscheidung, Urteil, Verfuegung)?
+2. Wann wurde der Bescheid wirksam bekannt gegeben? Bei Inlandsaufgabe zur Post ab 1. Januar 2025 gilt grundsätzlich der vierte Tag nach Aufgabe (§ 122 Abs. 2 Nr. 1 AO, Art. 97 § 1 Abs. 15 EGAO). Prüfen Sie den Aufgabezeitpunkt, Nichtzugang, späteren Zugang und im Zweifel die Nachweispflicht der Behörde. Bei der Bereitstellung zum Datenabruf gilt für nach dem 31. Dezember 2025 erlassene Verwaltungsakte grundsätzlich der vierte Tag nach Bereitstellung (§ 122a Abs. 4 AO, Art. 97 § 28 Abs. 2 EGAO). Prüfen Sie bei älteren Bescheiden die damalige Fassung und unterscheiden Sie Datenabruf, elektronische Übermittlung und förmliche Zustellung. [PostModG, BGBl. 2024 I Nr. 236](https://www.recht.bund.de/bgbl/1/2024/236/VO.html) · [BEG IV, BGBl. 2024 I Nr. 323](https://www.recht.bund.de/bgbl/1/2024/323/VO.html)
+3. Faellt das Fristende auf Wochenende oder Feiertag (§ 108 Abs. 3 AO)?
+4. Wurde die Frist bereits versaeumt? Prüfen ob Wiedereinsetzung § 110 AO oder § 56 FGO greift.
+5. Gibt es Hemmungstatbestaende (Aussenpruefung § 171 AO; vorläufige Festsetzung § 165 AO)?
+- **Was will der Mandant wirklich erreichen?** (Nicht: was steht im Standardweg, sondern: welches Ergebnis ist für den Mandanten persoenlich/wirtschaftlich das beste? Manchmal ist der schnellere Vergleich besser als der formal "richtige" Weg.)
+
+## Rechtsgrundlagen
+
+- **§ 108 AO** — Fristenberechnung; Verweis auf §§ 187 ff. BGB.
+- **§ 122 AO / § 122a AO** — Bekanntgabe und elektronische Bereitstellung.
+- **§ 355 AO** — Einspruchsfrist ein Monat.
+- **§ 47 FGO** — Klagefrist ein Monat ab Einspruchsentscheidung.
+- **§ 110 AO / § 56 FGO** — Wiedereinsetzung in den vorigen Stand.
+- **§§ 169 ff. AO** — Festsetzungsverjaehrung.
+- **§§ 228 ff. AO** — Zahlungsverjaehrung fuenf Jahre; Hemmung und Unterbrechung.
+
+## Aktuelle Rechtsprechung
+
+- Keine Pauschalzitate aus BeckRS allein; jede Entscheidung muss auf eine primaere oder offene Sekundaerquelle ruckfuehrbar sein.
+
+## Zentrale Normen
+
+§ 108 AO · § 122 AO · § 122a AO · § 355 AO · § 47 FGO · § 110 AO · § 56 FGO · §§ 169 ff. AO · §§ 228 ff. AO · § 171 AO (Ablaufhemmung)
+
+## Fristenmatrix (Schnellzugriff)
+
+| Verfahrensschritt | Frist | Rechtsgrundlage | Wiedereinsetzung |
+| --- | --- | --- | --- |
+| Einspruch gegen Steuerbescheid | 1 Monat ab Bekanntgabe | § 355 AO | § 110 AO |
+| Klage zum Finanzgericht | 1 Monat ab Einspruchsentscheidung | § 47 FGO | § 56 FGO |
+| Revision zum BFH | 1 Monat ab FG-Urteil | § 120 FGO | § 56 FGO |
+| Nichtzulassungsbeschwerde | 1 Monat ab FG-Urteil | § 116 FGO | § 56 FGO |
+| AdV-Antrag beim FA | jederzeit waehrend Einspruch | § 361 AO | nicht erforderlich |
+| AdV-Antrag beim FG | jederzeit waehrend Klage | § 69 FGO | nicht erforderlich |
+| Selbstanzeige (Sperrwirkung) | bis Bekanntgabe Prüfungsanordnung | § 371 Abs. 2 AO | nicht möglich |
+| Festsetzungsfrist regulaer | 4 Jahre | § 169 Abs. 2 Nr. 2 AO | n.a. |
+| Festsetzungsfrist Hinterziehung | 10 Jahre | § 169 Abs. 2 S. 2 AO | n.a. |
+| Zahlungsverjaehrung | 5 Jahre | § 228 AO | n.a. |
+
+## Abgrenzung zu anderen Skills dieses Plugins
+
+- Verfahrens-Sklls (`anw-einspruch-finanzamt`, `anw-aussetzung-vollziehung`, `anw-akteneinsicht-steuerakte`) decken den prozessualen Rahmen ab; dieser Skill liefert die **materielle** Begruendung.
+- Bei steuerstrafrechtlichen Beruehrungspunkten parallel `fa-stu-steuerhinterziehung-370-ao` und `fa-stu-selbstanzeige-371-ao` aufrufen.
+- Bei berufsrechtlichen Fragestellungen `fa-stu-stberg-vereinbare-taetigkeit` bzw. `fa-stu-rvg-steuerstreit` parallel ziehen.
+
+> Quellenregel: Entscheidungen nur nach Prüfung einer amtlichen oder frei zugänglichen Quelle mit Gericht, Entscheidungsform, Datum, Aktenzeichen und tragender Aussage ausgeben.
